@@ -14,6 +14,15 @@ utils/user_credentials*.txt
 # Local regression tests
 /tests/
 
+# Track the fixed paper dataset ZIP and its README, not unpacked data or other paper ZIPs.
+/data/*
+!/data/README.md
+/commonground-paper-data-v*.zip
+!/commonground-paper-data-v1.zip
+
+# Generated paper tables, figures, and reports
+**/reproduce_paper_results/results/
+
 # Azure App Service deployment artifacts (kept locally)
 /.deployment
 /.vscodeignore
